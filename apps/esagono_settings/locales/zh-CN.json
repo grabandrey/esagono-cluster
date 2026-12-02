@@ -1,0 +1,22 @@
+{
+  "Esagono": "Esagono 仪表设置",
+  "Comfort": "舒适",
+  "Sport": "运动",
+  "Track": "赛道",
+  "On": "开启",
+  "Off": "关闭",
+  "Drive mode": "驾驶模式",
+  "Redline": "转速红线",
+  "Shift flash": "换挡提示闪烁",
+  "Scale": "刻度范围",
+  "Dark backdrop": "深色背景",
+  "Demo sweep (no live rpm)": "指针演示（无需实时转速）",
+  "Reset to defaults": "恢复默认",
+  "Esagono service not running. Install \"Esagono Cluster\" and restart the head unit.": "Esagono 服务未运行。请安装 Esagono Cluster 并重启车机。",
+  "Connecting to the Esagono service...": "正在连接 Esagono 服务…",
+  "Renderer: ": "渲染器：",
+  "Live rpm: ": "实时转速：",
+  "Live rpm: waiting for the engine": "正在等待发动机转速",
+  "No live rpm: demo sweep": "暂无实时转速，正在演示",
+  "No live rpm (needs IterioDev Overlays)": "暂无实时转速，需要 IterioDev Overlays"
+}
